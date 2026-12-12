@@ -1,0 +1,45 @@
+{
+  "name": "dsh-session-log-extract",
+  "version": "0.1.0",
+  "description": "DSH 会话日志解压插件：把 skill 固化为 session_log_extract 工具（省注入 token），并在设置页提供标签页，输入 sessionId + 目标路径即可解压会话原文。",
+  "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "session-log", "zstd"],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/",
+    "README.md",
+    "LICENSE",
+    "cordis.patch.yml"
+  ],
+  "engines": {
+    "node": ">=24.9.0"
+  },
+  "scripts": {
+    "check": "node --check lib/index.js && node --check lib/client.js && node --check lib/session-log.js && node --check lib/constants.js",
+    "selfcheck": "node scripts/selfcheck.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-slots"]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.2.0-rc.1 <0.3.0-0"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/JiewiW/dsh-session-log-extract",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JiewiW/dsh-session-log-extract.git"
+  }
+}

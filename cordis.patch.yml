@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-session-log-extract
+      name: dsh-session-log-extract
