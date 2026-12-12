@@ -30,11 +30,11 @@ plugin_manager(action="install_bundle", target="/绝对路径/dsh-session-log-ex
 {"action":"stats","sessionId":"<uuid>"}
 ```
 
-设置页：打开 `设置 → 会话日志解压`，从下拉框选会话或手动填 id，填目标路径，点「解压到指定路径」。
+设置页：打开 `设置 → 会话日志解压`，从下拉框选会话或手动填 id，填保存位置，点「解压并保存」。保存位置可填**文件夹**（自动在其中生成 `<sessionId>.jsonl`）或**完整 .jsonl 文件路径**。
 
 ## 配置
 
-无必需配置。可选：`sessionRoot` 覆盖会话根目录（默认 `~/.dsh/sessions` 或环境变量 `DSH_SESSION_ROOT`）。
+无必需配置。会话日志默认从 `~/.dsh/sessions`（或环境变量 `DSH_SESSION_ROOT`）读取，设置页无需关心。工具调用时可选传 `sessionRoot` 参数覆盖（供高级脚本使用）。
 
 ## AI 生成声明
 

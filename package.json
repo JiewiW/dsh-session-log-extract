@@ -1,6 +1,6 @@
 {
   "name": "dsh-session-log-extract",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DSH 会话日志解压插件：把 skill 固化为 session_log_extract 工具（省注入 token），并在设置页提供标签页，输入 sessionId + 目标路径即可解压会话原文。",
   "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "session-log", "zstd"],
   "type": "module",
